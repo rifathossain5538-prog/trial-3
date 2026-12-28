@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tawfique &amp; Salma | Wedding Reception</title>
+<meta name="description" content="Wedding Reception of Tawfique &amp; Salma, Thursday 1 April 2027, 2:00 PM, Sena Malancha, Dhaka.">
+<meta property="og:title" content="Tawfique &amp; Salma | Wedding Reception">
+<meta property="og:description" content="Thursday, 1 April 2027 at 2:00 PM, Sena Malancha, Dhaka.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23663399'/><text x='16' y='21' font-size='13' text-anchor='middle' fill='%23FFFFFF' font-family='serif'>TS</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&family=Noto+Serif+Bengali:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+/* ---------- Theme ---------- */
+:root{
+  --ivory:#FFFFFF; --soft:#F9F7F2; --royal:#663399; --deep:#3D1C5C;
+  --lavender:#D9C48F; --gold:#C2A25F; --muted:#5F6679;
+  --serif:'Cormorant Garamond','Noto Serif Bengali',Georgia,serif;
+  --caps:'Cinzel','Noto Serif Bengali',Georgia,serif;
+  --script:'Pinyon Script','Noto Serif Bengali',cursive;
+  --sans:'Jost','Noto Serif Bengali',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{overflow-x:clip;font-family:var(--serif);color:var(--deep);background-color:var(--soft);min-height:100vh;overflow-x:hidden;line-height:1.5}
+body.locked{overflow:hidden}
+/* Woven diamond texture, same rhythm as the reference background */
+body::before,.gate::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:var(--soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cpath d='M48 18L78 48 48 78 18 48Z' fill='%23663399' opacity='.07'/%3E%3Cpath d='M48 34L62 48 48 62 34 48Z' fill='%23663399' opacity='.06'/%3E%3Crect x='44' y='44' width='8' height='8' fill='%23C2A25F' opacity='.75'/%3E%3Cpath d='M-5 0H5M0-5V5M91 0H101M96-5V5M-5 96H5M0 91V101M91 96H101M96 91V101' stroke='%23C2A25F' stroke-width='3' opacity='.55'/%3E%3Crect x='46' y='-3' width='6' height='6' fill='%23D9C48F' opacity='.5'/%3E%3Crect x='-3' y='46' width='6' height='6' fill='%23D9C48F' opacity='.5'/%3E%3C/svg%3E") center top;
+}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--royal);outline-offset:3px}
+
+/* ---------- Floating controls ---------- */
+.lang{position:fixed;top:max(10px,env(safe-area-inset-top));right:10px;z-index:90;display:flex;gap:2px;padding:3px;background:#fff;border:1px solid var(--gold);border-radius:30px;box-shadow:0 6px 16px rgba(61,28,92,.15)}
+.lang button{border:0;background:none;border-radius:30px;min-height:36px;padding:4px 13px;font:500 13px var(--sans);color:var(--deep)}
+.lang button[aria-pressed="true"]{background:var(--deep);color:#fff}
+.music{position:fixed;right:14px;bottom:max(14px,env(safe-area-inset-bottom));z-index:60;width:44px;height:44px;border-radius:50%;background:var(--deep);color:var(--ivory);border:1px solid var(--gold);font-size:19px;opacity:.92}
+.music[aria-pressed="true"]{background:var(--royal);box-shadow:0 0 0 5px rgba(217,196,143,.4)}
+
+/* ---------- Envelope gate ---------- */
+.gate{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;transition:opacity .9s ease,visibility .9s}
+.gate::before{position:absolute;z-index:0}
+.gate.gone{opacity:0;visibility:hidden}
+.envelope{position:relative;z-index:1;width:min(360px,84vw);aspect-ratio:4/3;perspective:1200px;filter:drop-shadow(0 22px 28px rgba(61,28,92,.28));animation:float 6s ease-in-out infinite;transition:transform 1s cubic-bezier(.6,0,.2,1) .9s}
+.env-back,.env-front,.env-flap,.env-letter{position:absolute}
+.env-back{inset:0;background:#E9DFCE;border-radius:5px}
+.env-letter{left:6%;right:6%;top:8%;bottom:6%;background:var(--ivory);border:1px solid var(--gold);z-index:1;display:flex;flex-direction:column;align-items:center;padding-top:7%;transition:transform 1s cubic-bezier(.4,0,.2,1) .65s}
+.env-letter b{font:400 clamp(30px,9vw,40px)/1.2 var(--script);color:var(--royal)}
+.env-front{inset:0;z-index:2;width:100%;height:100%}
+.env-flap{left:0;top:0;width:100%;height:50%;z-index:3;transform-origin:top;transition:transform .8s cubic-bezier(.5,0,.3,1),z-index 0s .4s}
+.env-flap svg{width:100%;height:100%;display:block}
+.seal{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;width:60px;height:60px;border-radius:50%;border:0;background:radial-gradient(circle at 35% 30%,#8552B5,var(--royal) 45%,var(--deep));color:var(--ivory);box-shadow:0 5px 12px rgba(40,32,14,.4),inset 0 0 0 7px rgba(255,255,255,.06),inset 0 0 0 8px rgba(194,162,95,.75);display:grid;place-items:center;padding:0;font:600 19px/1 var(--caps);letter-spacing:0;transition:transform .35s,opacity .4s}
+.seal::after{content:"";position:absolute;inset:-7px;border-radius:50%;border:1px solid var(--royal);animation:pulse 2.4s ease-out infinite}
+.seal:hover{transform:translate(-50%,-50%) scale(1.07)}
+.gate.opening .seal{opacity:0;transform:translate(-50%,-50%) scale(1.5);pointer-events:none}
+.gate.opening .env-flap{transform:rotateX(180deg);z-index:0}
+.gate.opening .env-letter{transform:translateY(-52%)}
+.gate.opening .envelope{animation:none;transform:translateY(12%) scale(1.14)}
+.hint{position:absolute;z-index:1;bottom:max(7vh,40px);left:0;right:0;text-align:center;font:500 12px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--deep);padding:0 60px}
+@keyframes float{50%{transform:translateY(-8px)}}
+@keyframes pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.45);opacity:0}}
+
+/* ---------- Framed cards ---------- */
+main{width:min(470px,100% - 24px);margin:0 auto;padding:20px 0 90px;display:flex;flex-direction:column;gap:18px}
+.card{position:relative;padding:12px;border-radius:6px;border:1px solid var(--gold);box-shadow:0 0 0 4px #fff,0 0 0 5px var(--gold),0 20px 40px rgba(80,62,20,.14);
+  background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Cpath d='M11 2L20 11 11 20 2 11Z' fill='none' stroke='%23C2A25F' stroke-opacity='.55'/%3E%3Ccircle cx='11' cy='11' r='1.6' fill='%23C2A25F'/%3E%3C/svg%3E") 0 0/22px 22px round}
+.paper{position:relative;background:linear-gradient(var(--ivory),var(--soft));text-align:center;padding:38px clamp(12px,4vw,30px)}
+/* zig-zag inner edge */
+.paper::before,.paper::after{content:"";position:absolute;pointer-events:none}
+.paper::before{left:0;right:0;top:-5px;height:5px;background:linear-gradient(135deg,transparent 50%,var(--soft) 50%) 0 0/8px 5px,linear-gradient(225deg,transparent 50%,var(--soft) 50%) 0 0/8px 5px}
+.paper::after{left:0;right:0;bottom:-5px;height:5px;background:linear-gradient(45deg,transparent 50%,var(--soft) 50%) 0 0/8px 5px,linear-gradient(-45deg,transparent 50%,var(--soft) 50%) 0 0/8px 5px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Main invitation ---------- */
+.hero .paper{padding:22px clamp(5px,2.4vw,16px) 24px}
+.arch{border:1.5px solid var(--gold);border-radius:999px 999px 0 0;padding:5px}
+.arch-in{border:1px solid rgba(194,162,95,.6);border-radius:999px 999px 0 0;padding:44px clamp(4px,2vw,12px) 26px}
+.mono{width:150px;height:104px;display:block;margin:0 auto;fill:var(--royal)}
+.bismillah{display:block;width:min(260px,82%);height:auto;margin:14px auto 12px;fill:#8A6A2C}
+.meaning{font-style:italic;font-size:13.5px;color:var(--muted)}
+.invite{font:500 12px/2 var(--caps);letter-spacing:.07em;text-transform:uppercase;margin:16px auto 6px;max-width:290px}
+h1{font-weight:400}
+h1 span{display:block;font:400 clamp(46px,14vw,58px)/1.25 var(--script);color:var(--deep)}
+h1 .amp{font-size:42px;color:#8A6A32;line-height:1.2}
+.rule{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--gold);margin:14px 0;font-size:16px}
+.rule::before,.rule::after{content:"";width:64px;height:1px;background:var(--gold)}
+.date{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.date .side{white-space:nowrap;border-block:1px solid var(--gold);padding:6px 0;font:500 11px var(--caps);letter-spacing:.1em;text-transform:uppercase}
+.date .day{display:block;font:500 46px/1.05 var(--caps)}
+.date .month{font:400 10px var(--sans);letter-spacing:.24em;text-transform:uppercase;white-space:nowrap}
+.pin{width:18px;height:18px;margin:14px auto 4px;display:block;color:#8A6A32}
+.venue-sm{font-size:18px;font-weight:600}
+.addr-sm{font:500 10.5px/1.8 var(--caps);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- Section typography ---------- */
+.eyebrow{font:600 11px var(--caps);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+h2{font:500 clamp(21px,6vw,25px)/1.4 var(--caps);letter-spacing:.07em;margin:8px 0 12px}
+.lead{font-size:19px}
+.venue{font:400 clamp(32px,9vw,38px)/1.3 var(--script);margin:10px 0}
+address{font-style:normal;color:var(--muted);font-size:17px}
+
+/* ---------- Countdown ---------- */
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px}
+.count div{border:1px solid var(--gold);background:var(--ivory);padding:9px 2px}
+.count b{display:block;font:500 clamp(23px,7vw,29px)/1.2 var(--caps);font-variant-numeric:tabular-nums}
+.count b.tick{animation:tick .45s ease}
+.count small{font:400 9px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.begun{font:italic 400 25px/1.5 var(--serif);margin-top:16px}
+@keyframes tick{from{transform:translateY(-6px);opacity:.2}}
+
+/* ---------- Map and buttons ---------- */
+.map{margin-top:18px;border:1px solid var(--gold);background:var(--soft)}
+.map iframe{display:block;width:100%;height:230px;border:0;filter:saturate(.9)}
+.map a{display:block;background:var(--deep);color:var(--ivory);text-decoration:none;font:600 10.5px var(--caps);letter-spacing:.14em;text-transform:uppercase;padding:12px 6px}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:46px;padding:11px 18px;border:1px solid var(--gold);background:var(--ivory);color:var(--deep);text-decoration:none;font:600 11px var(--caps);letter-spacing:.12em;text-transform:uppercase;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 7px 16px rgba(61,28,92,.22)}
+.btn.solid{background:var(--deep);color:var(--ivory)}
+.btn.solid:hover{background:var(--royal)}
+.btn:disabled{opacity:.5;cursor:not-allowed;transform:none;box-shadow:none}
+.btn svg{width:15px;height:15px}
+
+/* ---------- RSVP ---------- */
+form{text-align:left;margin-top:12px}
+label,legend{display:block;font:500 10px var(--sans);letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+input[type=text],select,textarea{width:100%;background:var(--ivory);border:1px solid var(--gold);border-radius:0;padding:10px 12px;font-size:17px}
+textarea{resize:vertical;min-height:70px}
+fieldset{border:0;min-width:0}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.choices label{margin:0;letter-spacing:0;text-transform:none;font:500 16px var(--serif);color:var(--deep);position:relative}
+.choices input{position:absolute;opacity:0}
+.choices span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;height:100%;padding:6px;border:1px solid var(--gold);cursor:pointer}
+.choices input:checked+span{background:var(--deep);color:var(--ivory)}
+.choices input:focus-visible+span{outline:2px solid var(--royal);outline-offset:2px}
+form .btn{width:100%;margin-top:20px}
+.note{margin-top:16px;padding:12px;border:1px dashed var(--royal);background:rgba(217,196,143,.14);text-align:center;font-size:16px}
+.status{text-align:center;margin-top:12px;font-size:17px;min-height:1px}
+.thanks{font-size:22px;font-style:italic;margin-top:16px}
+
+/* ---------- Contact ---------- */
+.numbers{font:400 clamp(20px,6vw,24px)/1.7 var(--caps);letter-spacing:.06em;margin-top:12px;white-space:nowrap}
+
+/* ---------- Number popup ---------- */
+.modal{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(20,26,44,.6);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.modal.open{opacity:1;visibility:visible}
+.dialog{position:relative;width:min(350px,100%);max-height:100%;overflow:auto;background:var(--ivory);border:1px solid var(--gold);outline:6px solid var(--deep);padding:34px 20px 24px;text-align:center;transform:translateY(20px) scale(.95);transition:transform .3s}
+.modal.open .dialog{transform:none}
+.close{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;background:none;font-size:28px;line-height:1}
+.dialog .btn{width:100%;margin-top:12px;font-size:17px;letter-spacing:.05em;min-height:54px}
+
+/* ---------- Roses ---------- */
+.rose{position:absolute;z-index:3;width:84px;height:84px;pointer-events:none;transform-origin:30% 90%;animation:sway var(--t,6s) ease-in-out var(--d,0s) infinite alternate;filter:drop-shadow(0 5px 6px rgba(40,32,14,.28))}
+.rose svg{width:100%;height:100%;overflow:visible}
+.rose.tl{left:-12px;top:-18px;--fx:1}
+.rose.tr{right:-12px;top:-18px;--fx:-1}
+.rose.bl{left:-12px;bottom:-18px;--fx:1;--fy:-1}
+.rose.br{right:-12px;bottom:-18px;--fx:-1;--fy:-1}
+.rose svg{transform:scale(var(--fx,1),var(--fy,1))}
+.gate .rose{width:clamp(110px,24vw,210px);height:clamp(110px,24vw,210px);z-index:1}
+.gate .rose.tl{left:-20px;top:-20px}
+.gate .rose.tr{right:-24px;top:34px}
+.gate .rose.br{right:-20px;bottom:-20px}
+.gate .rose.bl{left:-30px;bottom:-30px}
+@keyframes sway{from{rotate:-5deg;translate:0 0}to{rotate:6deg;translate:2px -3px}}
+@media(min-width:800px){
+  .card .rose{width:140px;height:140px}
+  .card .rose.tl,.card .rose.bl{left:-78px}
+  .card .rose.tr,.card .rose.br{right:-78px}
+}
+
+/* ---------- Butterflies ---------- */
+.sky{position:fixed;inset:0;z-index:55;pointer-events:none;overflow:hidden}
+.fly{position:absolute;left:0;top:0;will-change:transform;opacity:.88}
+.fly svg{display:block;width:100%;overflow:visible}
+.wing{transform-origin:30px 25px;animation:flap var(--f,.32s) ease-in-out infinite alternate}
+@keyframes flap{to{transform:scaleX(.28)}}
+
+/* Bangla: no letter-spacing, which breaks conjuncts */
+html[lang=bn] *{letter-spacing:0!important}
+html[lang=bn] .invite{font-size:14.5px}
+html[lang=bn] .eyebrow,html[lang=bn] label,html[lang=bn] legend,html[lang=bn] .btn,html[lang=bn] .map a,html[lang=bn] .hint,html[lang=bn] .date .side,html[lang=bn] .addr-sm{font-size:14px}
+html[lang=bn] h1 span{font-size:42px;line-height:1.5}
+html[lang=bn] .venue{font-size:30px}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+  .sky{display:none}
+  .reveal{opacity:1;transform:none}
+}
+
+/* ---------- Loader, back to top, transitions, touch ---------- */
+.loader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#fff;transition:opacity .7s,visibility .7s}
+.loader.done{opacity:0;visibility:hidden}
+.ring{width:66px;height:66px;border-radius:50%;border:2px solid rgba(194,162,95,.25);border-top-color:var(--gold);border-bottom-color:var(--deep);animation:spin 1.2s linear infinite}
+.shubho{font:600 36px/1.6 'Noto Serif Bengali',serif;color:#8A6A2C;animation:write 1.4s ease both}
+.wait{font:400 15px 'Noto Serif Bengali',serif;color:var(--muted)}
+.wait i{font-style:normal;animation:blink 1.2s infinite}
+.wait i:nth-child(2){animation-delay:.2s}.wait i:nth-child(3){animation-delay:.4s}
+@keyframes spin{to{rotate:360deg}}
+@keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@keyframes blink{50%{opacity:.15}}
+.top{position:fixed;right:14px;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 56px);z-index:60;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:#fff;color:var(--deep);font-size:20px;box-shadow:0 6px 16px rgba(61,28,92,.18)}
+main{transition:opacity .22s ease}
+main.swap{opacity:0}
+button,a,select,label{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.btn:active,.music:active,.top:active,.lang button:active,.choices span:active{transform:scale(.96)}
+.numbers a{text-decoration:none;display:inline-block;min-height:44px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.two{align-items:end}
+input[type=text],select{min-height:48px}
+.total{text-align:center;margin-top:10px;font-size:20px}
+.ts-seal{width:46px;height:36px;fill:#fff;overflow:visible}
+.ts-letter{width:44%;height:30%;fill:var(--royal);overflow:visible}
+.seal{width:66px;height:66px}
+.map p{padding:8px 10px;text-align:center;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body class="locked">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="ts" d="M362 813Q461 813 543 770Q625 728 692 654Q758 581 808 490Q840 432 868 372Q896 312 920 258Q944 205 963 166Q982 127 995 110Q940 90 868 74Q797 59 690 53Q615 49 556 70Q498 91 458 126Q417 162 396 204Q374 246 374 285Q374 322 391 346Q408 369 436 380Q463 391 492 391Q528 391 555 376Q582 361 600 340Q619 318 628 298Q638 279 638 270V269Q643 263 648 263Q658 263 658 277Q653 320 628 352Q602 384 566 401Q530 418 490 418Q449 418 411 398Q373 378 349 340Q325 302 325 248Q325 204 344 160Q364 117 404 80Q443 44 504 22Q565 0 648 0Q722 0 782 14Q843 28 898 48Q954 69 1011 89Q1027 69 1048 52Q1070 34 1092 34Q1112 34 1112 46Q1112 58 1098 58Q1083 58 1067 70Q1051 83 1039 98Q1110 121 1174 138Q1239 154 1286 154Q1331 154 1350 147Q1370 140 1370 124Q1370 118 1372 114Q1375 109 1382 109Q1387 109 1389 118Q1391 126 1391 131Q1391 155 1366 170Q1340 185 1302 185Q1269 185 1222 176Q1176 167 1124 152Q1072 138 1023 120Q986 180 960 242Q935 305 914 368Q892 431 868 492Q819 614 749 690Q679 767 584 802Q488 838 362 838Q247 838 166 804Q85 770 42 712Q0 653 0 581Q0 519 20 468Q41 417 78 383Q114 349 161 338Q168 338 168 343Q168 348 163 351Q111 382 84 438Q56 495 56 557Q56 639 98 696Q139 753 208 783Q278 813 362 813ZM1040 1005Q942 1005 860 976Q779 947 729 890Q679 834 674 751Q672 717 685 676Q698 635 722 594Q745 554 778 522Q810 489 847 472Q850 470 856 469Q863 468 866 468Q872 468 872 471Q872 476 857 487Q815 520 788 563Q760 606 746 655Q732 704 732 754Q732 813 758 856Q783 898 826 926Q869 953 924 966Q979 979 1039 979Q1106 979 1172 964Q1237 949 1291 921Q1374 877 1422 812Q1471 747 1471 683Q1471 649 1456 618Q1442 587 1410 562Q1386 543 1352 526Q1317 509 1278 493Q1240 477 1203 460Q1166 444 1138 425Q1098 398 1080 367Q1061 336 1061 305Q1061 268 1082 233Q1104 198 1142 170Q1179 141 1226 125Q1267 111 1316 103Q1364 95 1411 95Q1450 95 1486 100Q1521 106 1548 120Q1582 136 1600 162Q1618 189 1618 218Q1618 258 1582 288Q1569 298 1553 306Q1537 315 1515 321Q1511 322 1506 322Q1494 322 1494 315Q1494 311 1500 306Q1507 302 1520 301Q1550 297 1566 278Q1581 259 1581 234Q1581 208 1564 182Q1546 157 1510 140Q1474 122 1418 122Q1386 122 1348 129Q1309 136 1264 152Q1209 171 1172 208Q1136 245 1136 287Q1136 313 1154 340Q1171 366 1210 390Q1243 410 1285 430Q1327 449 1370 468Q1413 488 1448 510Q1503 544 1527 583Q1551 622 1551 663Q1551 711 1522 760Q1494 808 1448 850Q1402 893 1347 926Q1283 964 1202 984Q1122 1005 1040 1005Z"/></defs></svg>
+<div class="loader" id="loader" role="status" lang="bn">
+  <div class="ring"></div>
+  <p class="shubho">শুভ বিবাহ</p>
+  <p class="wait">আমন্ত্রণপত্র সাজানো হচ্ছে<i>.</i><i>.</i><i>.</i></p>
+</div>
+<button class="top" id="top" type="button" aria-label="Back to top" hidden>↑</button>
+
+<div class="lang" role="group" aria-label="Language">
+  <button type="button" data-lang="bn">বাংলা</button><button type="button" data-lang="en">English</button>
+</div>
+<button class="music" id="music" type="button" aria-pressed="false" aria-label="Play or pause music">♫</button>
+<div class="sky" id="sky" aria-hidden="true"></div>
+
+<!-- 1. Envelope -->
+<div class="gate" id="gate">
+  <span class="rose tl" data-rose style="--t:7s"></span>
+  <span class="rose br" data-rose style="--t:5.6s;--d:-2s"></span>
+  <span class="rose tr" data-rose style="--t:6.2s;--d:-1s"></span>
+  <span class="rose bl" data-rose style="--t:6.8s;--d:-3s"></span>
+  <div class="envelope">
+    <div class="env-back"></div>
+    <div class="env-letter" aria-hidden="true"><svg class="ts-letter" viewBox="0 0 1618 1005" aria-hidden="true"><use href="#ts"/></svg></div>
+    <svg class="env-front" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 0L200 150 400 0V300H0Z" fill="#F1E8D8"/>
+      <path d="M0 300L200 135 400 300Z" fill="#ECE2D0"/>
+      <path d="M0 0L200 150 400 0M0 300L200 135 400 300" fill="none" stroke="#C2A25F" stroke-width="1.2"/>
+      <rect x="10" y="10" width="380" height="280" fill="none" stroke="#C2A25F" opacity=".7"/>
+    </svg>
+    <div class="env-flap" aria-hidden="true">
+      <svg viewBox="0 0 400 174" preserveAspectRatio="none">
+        <path d="M0 0H400L200 174Z" fill="#EFE5D4" stroke="#C2A25F" stroke-width="1.5"/>
+        <path d="M22 0L200 155 378 0" fill="none" stroke="#C2A25F" opacity=".7"/>
+      </svg>
+    </div>
+    <button class="seal" id="seal" type="button" aria-label="Open the invitation"><svg class="ts-seal" viewBox="0 0 1618 1005" aria-hidden="true"><use href="#ts"/></svg></button>
+  </div>
+  <p class="hint" data-i="tap">Tap the seal to open</p>
+</div>
+
+<main id="main" inert>
+
+  <!-- 2–4. Invitation, names, date -->
+  <section class="card hero reveal">
+    <span class="rose tl" data-rose style="--t:6.4s"></span>
+    <span class="rose tr" data-rose style="--t:5.2s;--d:-1.7s"></span>
+    <span class="rose bl extra" data-rose style="--t:6.8s;--d:-2s"></span>
+    <span class="rose br extra" data-rose style="--t:7.2s;--d:-3s"></span>
+    <div class="paper"><div class="arch"><div class="arch-in">
+      <svg class="mono" viewBox="0 0 1618 1005" role="img" aria-label="T and S monogram"><use href="#ts"/></svg>
+      <svg class="bismillah" viewBox="0 0 2773 1553" role="img" aria-label="﷽" lang="ar"><path d="M722 656 716 638 746 621Q766 610 787 598Q808 585 827 569Q847 553 862 533Q877 513 884 488Q891 462 900 446Q909 429 921 418Q929 411 936 406Q944 402 952 398L956 397Q958 396 962 394Q993 382 1008 370Q1023 359 1027 340Q1031 321 1031 288L1030 196Q1030 152 1032 122Q1035 93 1043 67L1066 0L1080 2L1073 229Q1072 260 1068 290Q1065 319 1059 342Q1043 407 1018 432Q993 456 961 466Q955 468 950 470Q945 471 941 473Q928 477 919 484Q910 492 906 509Q895 560 884 584Q872 609 853 627Q841 640 834 642Q827 645 812 647ZM1128 416V147Q1128 116 1130 97Q1132 78 1139 58Q1146 37 1161 4L1172 8L1168 250Q1168 297 1160 338Q1153 380 1141 416ZM792 224 787 218Q796 201 804 190Q812 180 831 172L961 110L967 116L959 132Q950 149 942 157Q933 165 918 172ZM1496 292V269Q1533 253 1555 234Q1577 216 1588 196Q1574 182 1552 186Q1531 189 1509 211L1494 201Q1509 175 1532 152Q1554 129 1579 129Q1597 129 1606 139Q1615 149 1615 166Q1615 183 1606 210Q1598 236 1582 258Q1566 280 1543 284ZM1257 247 1252 241Q1261 223 1269 213Q1277 203 1296 194L1426 133L1432 139L1424 155Q1415 171 1406 179Q1398 187 1383 194ZM1589 799 1584 782 1614 765Q1634 754 1655 741Q1676 728 1695 713Q1715 696 1730 676Q1745 657 1752 631Q1758 605 1768 589Q1777 573 1788 562Q1800 551 1812 546Q1824 540 1839 534Q1866 523 1878 511Q1891 499 1894 480Q1898 462 1898 431V340Q1897 296 1900 266Q1902 236 1911 211L1933 143L1948 145L1941 372Q1940 403 1936 433Q1932 463 1926 486Q1915 531 1900 556Q1884 582 1864 594Q1844 605 1821 612V611Q1817 613 1814 614Q1811 615 1808 616Q1795 620 1786 628Q1777 635 1773 653Q1762 703 1750 728Q1739 752 1721 771Q1708 783 1701 786Q1694 789 1679 791ZM1995 560V291Q1995 260 1997 240Q1999 221 2006 200Q2014 180 2028 148L2039 151L2036 393Q2035 441 2028 482Q2020 524 2008 560ZM1665 291 1659 285Q1669 268 1677 258Q1685 247 1704 239L1834 177L1840 183L1832 199Q1823 216 1814 224Q1806 232 1791 239ZM2283 340 2275 263Q2273 242 2280 228Q2287 215 2294 204H2306V272Q2306 292 2302 308Q2298 324 2293 340ZM843 342Q828 342 821 330Q814 318 814 301Q814 280 821 261Q828 242 832 232L847 237Q842 249 839 258Q836 268 836 277Q836 293 850 296Q863 299 876 289L871 243L880 226H893L890 286Q897 293 908 292Q918 290 925 283L918 240L930 213H939Q944 245 944 263Q944 297 930 316Q916 334 901 334Q886 334 877 322Q872 329 864 336Q855 342 843 342ZM2484 672V403Q2484 372 2486 353Q2488 334 2495 314Q2502 293 2517 260L2528 264L2524 506Q2523 553 2516 595Q2508 637 2497 672ZM1716 409Q1701 409 1694 397Q1687 385 1687 368Q1687 347 1694 328Q1701 309 1705 299L1720 304Q1715 316 1712 326Q1709 335 1709 344Q1709 360 1722 363Q1736 366 1749 356L1743 310L1753 293H1766L1763 353Q1771 360 1782 358Q1792 357 1798 350L1791 307L1803 280H1812Q1814 294 1816 308Q1817 321 1817 330Q1817 364 1803 382Q1789 401 1773 401Q1759 401 1750 389Q1745 396 1736 402Q1728 409 1716 409ZM26 1553H12Q6 1494 3 1436Q0 1378 0 1315Q0 1273 2 1224Q4 1174 13 1124Q22 1075 41 1036Q62 994 86 968Q111 941 142 922Q159 911 176 902Q193 892 203 885Q199 879 196 870Q193 861 194 852Q233 785 268 753Q302 721 331 709Q360 697 381 691Q399 703 440 714Q482 725 536 732Q590 740 646 740Q678 740 737 736Q796 732 874 716Q951 700 1039 666Q1127 631 1218 570Q1308 510 1392 416Q1371 410 1352 399Q1333 388 1308 388Q1294 388 1284 395Q1273 402 1254 424L1239 412Q1260 374 1282 352Q1303 329 1330 329Q1353 329 1372 337Q1392 345 1410 352Q1428 360 1446 360Q1464 361 1484 347L1496 360Q1480 377 1464 396Q1449 416 1424 419Q1299 572 1170 664Q1041 756 909 797Q777 838 642 838Q607 838 564 835Q520 832 478 823Q435 814 401 796Q367 777 350 746Q321 754 299 767Q277 780 264 795Q286 807 306 826Q327 844 327 858Q327 874 314 896Q302 917 284 935Q265 953 245 959L173 977Q137 986 113 1003Q89 1020 74 1043Q55 1073 48 1115Q40 1157 38 1215Q37 1251 36 1304Q36 1358 37 1406Q39 1444 36 1480Q34 1516 26 1553ZM2245 477Q2229 477 2222 465Q2215 453 2215 437Q2215 416 2222 396Q2230 377 2234 367L2248 372Q2244 384 2240 394Q2237 404 2237 412Q2237 429 2253 432Q2269 434 2278 423L2272 379L2282 362H2295L2292 422Q2300 428 2310 426Q2321 425 2327 418L2320 375L2331 348H2340Q2342 362 2344 376Q2346 389 2346 398Q2346 432 2332 450Q2318 469 2302 469Q2287 469 2279 457Q2274 464 2265 470Q2256 477 2245 477ZM1533 1552 1519 1551Q1513 1492 1510 1434Q1507 1377 1507 1314Q1507 1272 1509 1222Q1511 1172 1520 1123Q1529 1074 1548 1035Q1575 979 1616 946Q1658 913 1716 908L1736 858L1748 859Q1765 893 1830 910Q1895 928 1989 928Q2035 928 2098 924Q2162 921 2238 905Q2315 889 2398 852Q2458 825 2520 786Q2582 746 2643 689Q2678 657 2694 629Q2711 601 2717 579Q2720 565 2722 538Q2723 511 2724 493Q2732 465 2740 444Q2748 423 2755 405H2765Q2765 469 2759 513Q2745 602 2685 694Q2636 767 2570 826Q2504 884 2426 926Q2331 977 2222 1004Q2114 1030 2003 1030Q1931 1030 1876 1022Q1820 1014 1784 1005L1754 1049H1743Q1727 1017 1704 1006Q1680 995 1661 995Q1636 995 1614 1008Q1593 1022 1581 1042Q1562 1071 1554 1114Q1547 1156 1545 1214Q1544 1250 1544 1304Q1543 1357 1544 1405Q1545 1443 1543 1478Q1541 1514 1533 1552ZM1938 803 1930 788Q1947 776 1970 759Q1992 742 2012 725Q2033 708 2044 697Q2073 668 2093 635Q2113 602 2135 558L2154 567Q2135 616 2150 640Q2165 664 2195 664Q2228 664 2247 639Q2266 614 2275 581L2293 585Q2288 610 2298 626Q2308 642 2327 642Q2357 642 2376 613L2367 506L2406 407H2422V530Q2422 563 2413 596Q2404 628 2390 657Q2383 672 2370 690Q2358 708 2340 722Q2323 735 2301 735Q2262 735 2251 701Q2239 724 2216 743Q2193 762 2159 762Q2106 762 2093 705Q2086 724 2076 735Q2067 746 2060 753Q2055 759 2032 770Q2009 780 1982 790Q1956 799 1938 803ZM2287 416Q2287 416 2287 416ZM984 1346Q932 1346 896 1321Q861 1296 844 1252Q826 1209 826 1155Q826 1088 846 1018Q867 947 894 883L916 890Q896 945 880 996Q864 1048 864 1104Q864 1169 902 1206Q939 1243 1008 1243Q1082 1243 1138 1205Q1194 1167 1226 1088Q1243 1047 1252 999Q1261 951 1261 902Q1261 876 1260 861Q1258 846 1258 838Q1258 827 1263 818Q1268 809 1275 809Q1303 812 1327 802Q1351 793 1363 777Q1375 761 1386 746Q1397 732 1413 732Q1411 694 1428 664Q1445 634 1473 612Q1501 590 1531 577Q1555 566 1582 558Q1608 550 1627 543Q1646 536 1646 530Q1646 520 1618 516Q1590 511 1549 511Q1529 511 1512 518Q1494 525 1476 542L1463 532Q1491 494 1512 476Q1533 457 1570 454Q1582 453 1607 454Q1632 455 1656 458Q1681 460 1691 467Q1698 473 1698 483Q1698 499 1686 520Q1675 540 1658 558Q1640 577 1622 590Q1610 598 1589 606Q1568 613 1545 620Q1514 630 1486 642Q1457 653 1457 672Q1457 676 1460 683Q1463 690 1473 694Q1502 706 1514 718Q1526 730 1526 744Q1526 758 1517 772Q1508 786 1497 798Q1486 809 1478 815Q1464 806 1451 800Q1438 795 1426 795Q1399 795 1369 831Q1350 854 1333 869Q1316 884 1293 886Q1291 980 1270 1058Q1248 1136 1207 1204Q1171 1265 1114 1306Q1057 1346 984 1346ZM1319 728 1310 651Q1309 631 1316 617Q1323 603 1330 593H1341V661Q1341 680 1338 696Q1334 713 1329 728ZM1083 1036Q1080 1036 1077 1036Q1074 1035 1069 1034Q1040 1026 1026 1010Q1012 993 1012 978Q1012 964 1019 954Q1026 944 1030 937L1058 901H1062Q1068 919 1082 929Q1097 943 1127 949Q1140 950 1140 960Q1140 964 1135 974L1098 1027Q1092 1036 1083 1036ZM2675 1081Q2672 1081 2669 1080Q2666 1080 2661 1079Q2632 1071 2618 1055Q2604 1039 2604 1023Q2604 1010 2611 1000Q2618 989 2622 982L2650 947H2654Q2659 963 2674 975Q2691 989 2719 995Q2732 996 2732 1006Q2732 1011 2727 1019L2690 1073Q2683 1081 2675 1081ZM405 1097Q403 1097 400 1096Q397 1096 393 1095Q367 1088 354 1073Q341 1058 341 1044Q341 1033 348 1023Q354 1013 358 1007L383 975H387Q392 994 410 1006Q428 1017 450 1020L496 959H500Q505 976 521 986Q537 997 559 1002Q571 1003 571 1012Q571 1017 566 1025L532 1073Q526 1081 518 1081Q516 1081 513 1080Q510 1080 506 1079Q484 1073 471 1063Q458 1053 452 1043L420 1089Q414 1097 405 1097ZM565 1199 559 1193Q568 1176 576 1166Q584 1155 603 1146L734 1085L739 1091L731 1107Q723 1123 714 1131Q706 1139 690 1146ZM2598 1229 2592 1223Q2602 1206 2610 1196Q2618 1185 2637 1176L2767 1115L2773 1121L2765 1137Q2756 1153 2748 1162Q2739 1170 2724 1176ZM1682 1247 1676 1241Q1686 1223 1694 1213Q1702 1203 1721 1194L1851 1133L1857 1139L1849 1155Q1840 1171 1832 1179Q1823 1187 1808 1194ZM130 1260 125 1254Q134 1237 142 1226Q150 1216 169 1208L300 1146L305 1152L297 1168Q288 1185 280 1193Q271 1201 256 1208ZM924 1507 918 1501Q928 1484 936 1474Q944 1463 963 1454L1093 1393L1099 1399L1090 1415Q1082 1431 1074 1440Q1065 1448 1049 1454Z"/></svg>
+      <p class="meaning" data-i="meaning">“In the name of Allah, the Most Beneficent &amp; the Most Merciful”</p>
+      <p class="invite" data-i="invite">We graciously invite you to honor us with your presence and blessings at the wedding reception of</p>
+      <h1><span data-i="groom">Tawfique</span><span class="amp">&amp;</span><span data-i="bride">Salma</span></h1>
+      <div class="rule" aria-hidden="true">◆</div>
+      <div class="date">
+        <div class="side" data-i="weekday">Thursday</div>
+        <div><span class="day" data-i="dayNum">01</span><span class="month" data-i="month">April 2027</span></div>
+        <div class="side" data-i="time">2:00 PM</div>
+      </div>
+      <svg class="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>
+      <p class="venue-sm" data-i="venue">Sena Malancha</p>
+      <p class="addr-sm" data-i="addrShort">Western Side of Naval HQ,<br>Airport Road, Dhaka, Bangladesh</p>
+    </div></div></div>
+  </section>
+
+  <!-- 5. Countdown -->
+  <section class="card reveal">
+    <span class="rose br" data-rose style="--t:7.3s;--d:-3s"></span>
+    <span class="rose tl extra" data-rose style="--t:6.0s;--d:-0s"></span>
+    <span class="rose tr extra" data-rose style="--t:6.4s;--d:-1s"></span>
+    <span class="rose bl extra" data-rose style="--t:6.8s;--d:-2s"></span>
+    <div class="paper">
+      <p class="eyebrow" data-i="counting">Counting down to the celebration</p>
+      <div class="count" id="count" role="timer">
+        <div><b id="cd">0</b><small data-i="days">Days</small></div>
+        <div><b id="ch">00</b><small data-i="hours">Hours</small></div>
+        <div><b id="cm">00</b><small data-i="mins">Minutes</small></div>
+        <div><b id="cs">00</b><small data-i="secs">Seconds</small></div>
+      </div>
+      <p class="begun" id="begun" data-i="begun" hidden>The Celebration Has Begun. Thank You for Being With Us.</p>
+    </div>
+  </section>
+
+  <!-- 6–9. Event, venue, map, calendar -->
+  <section class="card reveal">
+    <span class="rose tl" data-rose style="--t:5.8s;--d:-.8s"></span>
+    <span class="rose tr extra" data-rose style="--t:6.4s;--d:-1s"></span>
+    <span class="rose bl extra" data-rose style="--t:6.8s;--d:-2s"></span>
+    <span class="rose br extra" data-rose style="--t:7.2s;--d:-3s"></span>
+    <div class="paper">
+      <p class="eyebrow" data-i="theEvent">The Event</p>
+      <h2 data-i="reception">Wedding Reception</h2>
+      <p class="lead" data-i="fullDate">Thursday, 1st April 2027</p>
+      <p class="lead" data-i="time">2:00 PM</p>
+      <div class="rule" aria-hidden="true">◇</div>
+      <p class="eyebrow" data-i="venueLabel">Venue</p>
+      <p class="venue" data-i="venue">Sena Malancha</p>
+      <address data-i="address">Western Side of Naval HQ<br>Airport Road, Dhaka<br>Bangladesh</address>
+      <div class="map">
+        <iframe title="Map of Sena Malancha, Dhaka" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1500!2d90.4002824!3d23.8031777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c71b99a1726d%3A0x2067f8c3cc94131f!2sSena%20Malancha!5e0!3m2!1sen!2sbd!4v1700000000000" allowfullscreen></iframe>
+        <a href="https://maps.app.goo.gl/dkoGyQ9wTZ4zpt1o6" target="_blank" rel="noopener" data-i="viewMap">View on Google Maps ↗</a>
+      </div>
+      <div class="row">
+        <a class="btn solid" href="https://maps.app.goo.gl/dkoGyQ9wTZ4zpt1o6" target="_blank" rel="noopener" data-i="directions">Get Directions</a>
+        <a class="btn" id="calendar" target="_blank" rel="noopener" data-i="calendar" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding%20Reception%20of%20Tawfique%20%26%20Salma&amp;dates=20270401T080000Z%2F20270401T110000Z&amp;ctz=Asia%2FDhaka&amp;location=Sena%20Malancha%2C%20Western%20Side%20of%20Naval%20HQ%2C%20Airport%20Road%2C%20Dhaka%2C%20Bangladesh&amp;details=https%3A%2F%2Fmaps.app.goo.gl%2FdkoGyQ9wTZ4zpt1o6">Add to Calendar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. RSVP -->
+  <section class="card reveal">
+    <span class="rose tr" data-rose style="--t:6.8s;--d:-4s"></span>
+    <span class="rose tl extra" data-rose style="--t:6.0s;--d:-0s"></span>
+    <span class="rose bl extra" data-rose style="--t:6.8s;--d:-2s"></span>
+    <span class="rose br extra" data-rose style="--t:7.2s;--d:-3s"></span>
+    <div class="paper">
+      <p class="eyebrow" data-i="kindly">Kindly Respond</p>
+      <h2 data-i="join">Will you join us?</h2>
+      <p class="note" id="offline" data-i="offline" hidden>Your reply will be sent to us on WhatsApp.</p>
+      <form id="rsvp">
+        <label for="name" data-i="yourName">Full Name</label>
+        <input type="text" id="name" name="name" maxlength="100" required autocomplete="name" data-ph="namePh" placeholder="Full name">
+        <label for="family" data-i="family">Which family are you from?</label>
+        <input type="text" id="family" name="family" maxlength="100" required data-ph="familyPh" placeholder="e.g. Rahman family">
+        <fieldset>
+          <legend data-i="attendance">Attendance</legend>
+          <div class="choices">
+            <label><input type="radio" name="attending" value="yes" checked><span data-i="yes">Joyfully attending</span></label>
+            <label><input type="radio" name="attending" value="no"><span data-i="no">Sadly can't come</span></label>
+          </div>
+        </fieldset>
+        <div id="guestsWrap">
+          <div class="two">
+            <div><label for="adults" data-i="adults">Adults (including you)</label><select id="adults" name="adults"></select></div>
+            <div><label for="children" data-i="children">Children</label><select id="children" name="children"></select></div>
+          </div>
+          <p class="total"><span data-i="total">Total guests</span>: <b id="total">1</b></p>
+        </div>
+        <label for="message" data-i="noteLabel">A note for the couple (optional)</label>
+        <textarea id="message" name="message" maxlength="500" data-ph="notePh" placeholder="Your wishes"></textarea>
+        <button class="btn solid" id="send" type="submit" data-i="send">Send My RSVP</button>
+        <p class="status" id="status" role="status"></p>
+      </form>
+      <p class="thanks" id="thanks" role="status" hidden></p>
+    </div>
+  </section>
+
+  <!-- 11. Contact -->
+  <section class="card reveal">
+    <span class="rose bl" data-rose style="--t:5.4s;--d:-2.4s"></span>
+    <span class="rose br" data-rose style="--t:6.6s;--d:-1s"></span>
+    <span class="rose tl extra" data-rose style="--t:6.0s;--d:-0s"></span>
+    <span class="rose tr extra" data-rose style="--t:6.4s;--d:-1s"></span>
+    <div class="paper">
+      <p class="eyebrow" data-i="moreInfo">For additional information</p>
+      <h2 data-i="touch">Get in Touch</h2>
+      <p class="meaning" data-i="queries">For any queries regarding the reception, please feel free to contact</p>
+      <p class="numbers"><a href="tel:+8801769000604" data-num>+880 1769-000604</a><br><a href="tel:+8801715081289" data-num>+880 1715-081289</a></p>
+      <div class="row">
+        <button class="btn solid" type="button" data-open="call" data-i="callUs">Call Us</button>
+        <button class="btn" type="button" data-open="wa">WhatsApp</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Number selection popup -->
+<div class="modal" id="modal">
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="close" id="close" type="button" aria-label="Close">×</button>
+    <p class="eyebrow" data-i="choose">Choose a number</p>
+    <h2 id="mTitle"></h2>
+    <a class="btn solid" id="n1" data-num>+880 1769-000604</a>
+    <a class="btn" id="n2" data-num>+880 1715-081289</a>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+"use strict";
+/* =========================================================
+   SETTINGS: edit these
+   ========================================================= */
+const SUPABASE_URL      = "YOUR_SUPABASE_PROJECT_URL";   // e.g. https://abcd.supabase.co
+const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";      // anon/publishable key ONLY, never service_role
+const MUSIC_FILE        = "wedding.mp3";   // put this file beside index.html
+
+/* Database setup: run setup.sql once. Guest list: admin.html */
+
+const EVENT_TIME = Date.parse("2027-04-01T14:00:00+06:00");
+const $ = s => document.querySelector(s);
+const $$ = s => document.querySelectorAll(s);
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------- Languages ---------- */
+const BN = {
+  tap:"খুলতে সিলটিতে স্পর্শ করুন",
+  meaning:"“পরম করুণাময় অসীম দয়ালু আল্লাহর নামে”",
+  invite:"নিম্নোক্ত বিবাহোত্তর সংবর্ধনা অনুষ্ঠানে আপনার উপস্থিতি ও দোয়া কামনা করে আপনাকে সাদর আমন্ত্রণ জানাচ্ছি",
+  groom:"তৌফিক", bride:"সালমা", weekday:"বৃহস্পতিবার", dayNum:"০১", month:"এপ্রিল ২০২৭", time:"দুপুর ২:০০",
+  venue:"সেনা মালঞ্চ",
+  addrShort:"নৌ সদর দপ্তরের পশ্চিম পাশে,<br>এয়ারপোর্ট রোড, ঢাকা, বাংলাদেশ",
+  address:"নৌ সদর দপ্তরের পশ্চিম পাশে<br>এয়ারপোর্ট রোড, ঢাকা<br>বাংলাদেশ",
+  counting:"শুভ মুহূর্তের অপেক্ষায়", days:"দিন", hours:"ঘণ্টা", mins:"মিনিট", secs:"সেকেন্ড",
+  begun:"উৎসব শুরু হয়েছে। আমাদের সাথে থাকার জন্য ধন্যবাদ।",
+  theEvent:"অনুষ্ঠান", reception:"বিবাহোত্তর সংবর্ধনা", fullDate:"বৃহস্পতিবার, ১লা এপ্রিল ২০২৭",
+  venueLabel:"স্থান", viewMap:"গুগল ম্যাপে দেখুন ↗", directions:"পথনির্দেশ", calendar:"ক্যালেন্ডারে যোগ করুন",
+  kindly:"অনুগ্রহ করে জানান", join:"আপনি কি আসছেন?",
+  offline:"আপনার উত্তরটি হোয়াটসঅ্যাপে আমাদের কাছে পাঠানো হবে।",
+  family:"কোন পরিবার থেকে আসছেন?", familyPh:"যেমন: রহমান পরিবার", adults:"বড় (আপনিসহ)", children:"শিশু", total:"মোট অতিথি", top:"উপরে যান", yourName:"পূর্ণ নাম", namePh:"আপনার পূর্ণ নাম", attendance:"উপস্থিতি",
+  yes:"সানন্দে আসছি", no:"দুঃখিত, আসতে পারছি না", noteLabel:"দম্পতির জন্য বার্তা (ঐচ্ছিক)", notePh:"আপনার শুভকামনা", send:"উত্তর পাঠান",
+  moreInfo:"বিস্তারিত জানতে", touch:"যোগাযোগ করুন",
+  queries:"অনুষ্ঠান সম্পর্কে যেকোনো প্রশ্নে নির্দ্বিধায় যোগাযোগ করুন",
+  callUs:"কল করুন", choose:"একটি নম্বর বেছে নিন", call:"কল করুন", wa:"হোয়াটসঅ্যাপ",
+  sending:"পাঠানো হচ্ছে…", fail:"আপনার উত্তর পাঠানো যায়নি। আবার চেষ্টা করুন বা আমাদের ফোন করুন।",
+  okYes:"ধন্যবাদ! আপনার উত্তর পেয়েছি। দেখা হবে ইনশাআল্লাহ।",
+  okNo:"জানানোর জন্য ধন্যবাদ। আমাদের জন্য দোয়া করবেন।",
+  needName:"অনুগ্রহ করে আপনার নাম ও পরিবারের নাম লিখুন।",
+  waOpened:"হোয়াটসঅ্যাপ খোলা হয়েছে। উত্তরটি পৌঁছাতে সেখানে Send চাপুন।"
+};
+const EN = {
+  call:"Call Us", wa:"WhatsApp", sending:"Sending…",
+  fail:"Your RSVP could not be sent. Please try again or call us.",
+  okYes:"Thank you! Your RSVP has been received. We look forward to seeing you.",
+  okNo:"Thank you for letting us know. Please keep us in your prayers.",
+  needName:"Please enter your name and family name.",
+  waOpened:"WhatsApp has opened. Press Send there so your reply reaches us."
+};
+$$("[data-i]").forEach(el => EN[el.dataset.i] ??= el.innerHTML);
+$$("[data-ph]").forEach(el => EN[el.dataset.ph] = el.placeholder);
+let lang = "en";
+const t = k => (lang === "bn" ? BN : EN)[k];
+const digits = s => lang === "bn" ? String(s).replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]) : String(s);
+
+function total(){ $("#total").textContent = digits(Number($("#adults").value) + Number($("#children").value)); }
+function setLang(next){
+  lang = next;
+  document.documentElement.lang = lang;
+  $$("[data-i]").forEach(el => el.innerHTML = t(el.dataset.i));
+  $$("[data-ph]").forEach(el => el.placeholder = t(el.dataset.ph));
+  $$("[data-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
+  [["#adults", 1], ["#children", 0]].forEach(([id, min]) => {
+    const g = $(id), keep = g.value || String(min);
+    g.innerHTML = Array.from({length:7 - min}, (_, i) => `<option value="${i + min}">${digits(i + min)}</option>`).join("");
+    g.value = keep;
+  });
+  total();
+  $("#status").textContent = "";
+  if (attendedAnswer !== null) $("#thanks").textContent = t(attendedAnswer ? "okYes" : "okNo");
+  tick();
+  try { localStorage.setItem("lang", lang); } catch {}
+}
+let attendedAnswer = null;
+$$("[data-lang]").forEach(b => b.onclick = () => {
+  if (b.dataset.lang === lang) return;
+  const m = $("#main");
+  m.classList.add("swap");
+  setTimeout(() => { setLang(b.dataset.lang); m.classList.remove("swap"); }, reduced ? 0 : 220);
+});
+
+/* ---------- Countdown ---------- */
+function put(id, value){
+  const el = $(id), text = digits(value);
+  if (el.textContent === text) return;
+  el.textContent = text;
+  el.classList.remove("tick"); void el.offsetWidth; el.classList.add("tick");
+}
+function tick(){
+  const left = EVENT_TIME - Date.now();
+  $("#count").hidden = left <= 0;
+  $("#begun").hidden = left > 0;
+  $("[data-i=counting]").hidden = left <= 0;
+  if (left <= 0) return;
+  const s = Math.floor(left / 1000), two = n => String(n).padStart(2, "0");
+  put("#cd", Math.floor(s / 86400));
+  put("#ch", two(Math.floor(s / 3600) % 24));
+  put("#cm", two(Math.floor(s / 60) % 60));
+  put("#cs", two(s % 60));
+}
+setInterval(tick, 1000);
+
+/* ---------- Music ---------- */
+let track, playing = false;
+function setMusic(on){
+  playing = on;
+  $("#music").setAttribute("aria-pressed", on);
+  track ??= Object.assign(new Audio(MUSIC_FILE), {loop:true, volume:.45});
+  if (on) track.play().catch(() => setMusic(false));
+  else track.pause();
+}
+$("#music").onclick = () => setMusic(!playing);
+let resume = false;
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden){ resume = playing; if (playing) setMusic(false); }
+  else if (resume) setMusic(true);
+});
+
+/* ---------- Envelope opening ---------- */
+$("#seal").onclick = () => {
+  const gate = $("#gate");
+  if (gate.classList.contains("opening")) return;
+  gate.classList.add("opening");
+  setMusic(true);   // the tap lets the browser play sound
+  setTimeout(() => {
+    gate.classList.add("gone");
+    document.body.classList.remove("locked");
+    $("#main").inert = false;
+    scrollTo(0, 0);
+    watchCards();
+    startButterflies();
+  }, reduced ? 0 : 1900);
+};
+function watchCards(){
+  if (!("IntersectionObserver" in window)) return $$(".reveal").forEach(c => c.classList.add("in"));
+  const io = new IntersectionObserver(list => list.forEach(e => {
+    if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+  }), {threshold:.06});
+  $$(".reveal").forEach(c => io.observe(c));
+}
+
+/* ---------- Purple roses (inline SVG, no image files) ---------- */
+function flowerSVG(n){
+  const grad = (id, a, b) => `<radialGradient id="${id}${n}" cx="0" cy="0" r="36" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></radialGradient>`;
+  const ring = (d, count, size, turn, fill) => Array.from({length:count}, (_, i) =>
+    `<path d="${d}" transform="rotate(${turn + i * 360 / count}) scale(${size})" fill="url(#${fill}${n})" stroke="#4B1F73" stroke-width=".7" stroke-opacity=".5"/>`).join("");
+  const seeds = (count, r, fill) => Array.from({length:count}, (_, i) =>
+    `<circle cx="${(r * Math.cos(i * 6.283 / count)).toFixed(1)}" cy="${(r * Math.sin(i * 6.283 / count)).toFixed(1)}" r="1.7" fill="${fill}"/>`).join("");
+  const ROSE = "M0 0C-17-4-23-22-14-30C-8-35-3-31 0-33C4-31 9-35 15-30C23-22 17-4 0 0Z";
+  const THIN = "M0 0C-7-10-7-27 0-36C7-27 7-10 0 0Z";
+  const POINT = "M0 0C-16-8-13-26 0-38C13-26 16-8 0 0Z";
+  const ROUND = "M0 0C-22-8-26-34 0-33C26-34 22-8 0 0Z";
+  const BLOOMS = {
+    rose: () => ring(ROSE,5,1.1,8,"a") + ring(ROSE,5,.85,44,"b") + ring(ROSE,5,.62,10,"a") + ring(ROSE,3,.4,5,"c") +
+      `<path d="M-5 2C-9-7 3-12 7-4C10 4-1 9-3 2" fill="none" stroke="#EBDDF8" stroke-width="1.3"/>`,
+    daisy: () => ring(THIN,14,1.08,0,"b") + ring(THIN,14,.82,13,"a") + `<circle r="7" fill="#E5B94E"/>` + seeds(8,4.5,"#8A6A2C"),
+    lotus: () => ring(POINT,8,1.05,0,"b") + ring(POINT,8,.78,22,"a") + ring(POINT,6,.5,0,"c") + `<circle r="5" fill="#E5B94E"/>`,
+    anemone: () => ring(ROUND,6,1.05,0,"b") + ring(ROUND,6,.7,30,"a") + `<circle r="8" fill="#2A0F40"/>` + seeds(12,11,"#2A0F40"),
+    orchid: () => ring(POINT,3,1.1,0,"a") + ring(ROUND,2,.95,-60,"b") + ring(ROUND,2,.95,60,"b").split("/>")[0] + "/>" +
+      `<path d="M0-2C16 4 14 24 0 20C-14 24-16 4 0-2Z" fill="url(#c${n})"/><circle r="4" fill="#F3D27A"/>`
+  };
+  const names = Object.keys(BLOOMS), main = names[n % names.length], side = names[(n + 2) % names.length];
+  const leaf = tr => `<g transform="${tr}"><path d="M0 0C10-16 30-17 44-3C30 12 11 13 0 0Z" fill="#6E7F62"/><path d="M2 0Q22-3 40-3" stroke="#C3CDB4" stroke-width=".7" fill="none"/></g>`;
+  const lavender = `<g transform="translate(62 52) rotate(58)"><path d="M0 0V-58" stroke="#6E7F62" stroke-width="1.5"/>${Array.from({length:11}, (_, i) =>
+    `<ellipse cx="${i % 2 ? 3.5 : -3.5}" cy="${-24 - i * 3.4}" rx="3" ry="4.6" fill="${i % 3 ? "#8E5BC0" : "#B38BDD"}"/>`).join("")}</g>`;
+  return `<svg viewBox="0 0 120 120" aria-hidden="true"><defs>${grad("a","#3B1A58","#A877D1")}${grad("b","#5B2A86","#C9A6EA")}${grad("c","#2C1042","#7B42AE")}</defs>
+  ${lavender}${leaf("translate(58 66) rotate(28)")}${leaf("translate(56 68) rotate(78) scale(.9)")}${leaf("translate(62 56) rotate(-12) scale(.85)")}
+  <g transform="translate(50 50)">${BLOOMS[main]()}</g><g transform="translate(92 90) scale(.48)">${BLOOMS[side]()}</g></svg>`;
+}
+$$("[data-rose]").forEach((el, i) => el.innerHTML = flowerSVG(i));
+
+/* ---------- Purple butterflies ---------- */
+const WING = `<path d="M30 24C26 8 12-1 4 4C-1 10 6 24 30 26Z" fill="#6F35A8" stroke="#2E104A" stroke-width="1.2"/>
+<path d="M30 27C16 24 6 32 10 41C15 49 27 40 30 29Z" fill="#A06AD6" stroke="#2E104A" stroke-width="1.2"/>
+<path d="M28 24L8 8M28 25L10 17M28 28L14 39" stroke="#2E104A" stroke-width=".6" fill="none"/>
+<g fill="#F0E2FF"><circle cx="7" cy="8" r="1.4"/><circle cx="6" cy="13" r="1"/><circle cx="13" cy="42" r="1.1"/></g><circle cx="17" cy="36" r="2.4" fill="#D9BCF5"/>`;
+const butterfly = `<svg viewBox="0 0 60 50"><g class="wing">${WING}</g><g class="wing"><g transform="matrix(-1 0 0 1 60 0)">${WING}</g></g>
+<path d="M30 17V38" stroke="#220A38" stroke-width="3" stroke-linecap="round"/><path d="M30 18Q27 9 23 7M30 18Q33 9 37 7" stroke="#220A38" stroke-width=".8" fill="none"/></svg>`;
+
+function startButterflies(){
+  if (reduced) return;
+  const count = innerWidth < 600 ? 8 : 13;
+  const flock = Array.from({length:count}, (_, i) => {
+    const el = document.createElement("div");
+    const size = (innerWidth < 600 ? 36 : 52) + (i % 3) * 8;
+    el.className = "fly";
+    el.style.width = size + "px";
+    el.style.setProperty("--f", (.22 + i * .04) + "s");
+    el.innerHTML = butterfly;
+    $("#sky").append(el);
+    return {el, dir:i % 2 ? -1 : 1, x:Math.random(), y:.12 + .76 * i / count,
+            speed:.025 + Math.random() * .025, phase:Math.random() * 6.28};
+  });
+  let last = performance.now();
+  (function frame(now){
+    const dt = Math.min((now - last) / 1000, .05); last = now;
+    for (const b of flock){
+      // uneven speed and two overlapping waves give an organic path
+      b.x += b.dir * b.speed * dt * (1 + .5 * Math.sin(now / 900 + b.phase));
+      if (b.x > 1.12 || b.x < -.12){ b.dir *= -1; b.y = .1 + Math.random() * .8; }
+      const px = b.x * innerWidth;
+      const wave = Math.sin(now / 1300 + b.phase) * 55 + Math.sin(now / 430 + b.phase * 2) * 14;
+      const tilt = b.dir * 18 + Math.cos(now / 1300 + b.phase) * 16;
+      b.el.style.transform = `translate3d(${px}px,${b.y * innerHeight + wave}px,0) rotate(${tilt}deg)`;
+    }
+    requestAnimationFrame(frame);
+  })(last);
+}
+
+/* ---------- Call / WhatsApp popup ---------- */
+const PHONES = ["8801769000604", "8801715081289"];
+let opener = null;
+function openModal(type, from){
+  opener = from;
+  [$("#n1"), $("#n2")].forEach((a, i) => {
+    a.href = type === "call" ? `tel:+${PHONES[i]}` : `https://wa.me/${PHONES[i]}`;
+    if (type === "wa"){ a.target = "_blank"; a.rel = "noopener"; }
+    else { a.removeAttribute("target"); a.removeAttribute("rel"); }
+  });
+  $("#mTitle").dataset.i = type;
+  $("#mTitle").textContent = t(type);
+  $("#modal").classList.add("open");
+  $("#main").inert = true;
+  setTimeout(() => $("#close").focus(), 50);
+}
+function closeModal(){
+  $("#modal").classList.remove("open");
+  $("#main").inert = false;
+  opener?.focus({preventScroll:true});
+}
+$$("[data-open]").forEach(b => b.onclick = () => openModal(b.dataset.open, b));
+$("#close").onclick = closeModal;
+$("#modal").onclick = e => { if (e.target.id === "modal") closeModal(); };
+$$("#n1,#n2").forEach(a => a.addEventListener("click", () => setTimeout(closeModal, 300)));
+addEventListener("keydown", e => { if (e.key === "Escape" && $("#modal").classList.contains("open")) closeModal(); });
+
+/* ---------- RSVP ---------- */
+function unsafeKey(key){          // refuse secret / service-role keys
+  if (key.startsWith("sb_secret_")) return true;
+  try { return JSON.parse(atob(key.split(".")[1].replace(/-/g,"+").replace(/_/g,"/"))).role === "service_role"; }
+  catch { return false; }
+}
+let db = null;
+if (/^https:\/\/.+/.test(SUPABASE_URL) && !SUPABASE_ANON_KEY.startsWith("YOUR_") && !unsafeKey(SUPABASE_ANON_KEY) && window.supabase){
+  try { db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY); } catch (err) { console.warn(err); }
+}
+if (!db) $("#offline").hidden = false;
+$("#adults").onchange = $("#children").onchange = total;
+$$("[name=attending]").forEach(r => r.onchange = () => $("#guestsWrap").hidden = r.value === "no");
+$("#rsvp").onsubmit = async e => {
+  e.preventDefault();
+  const form = e.target, status = $("#status");
+  const name = form.elements.name.value.trim(), family = form.elements.family.value.trim();
+  if (!name || !family){ status.textContent = t("needName"); return; }
+  const attending = form.elements.attending.value === "yes";
+  const adults = attending ? Number(form.elements.adults.value) : 0;
+  const children = attending ? Number(form.elements.children.value) : 0;
+  const message = form.elements.message.value.trim();
+  if (!db){   // no database yet: send the reply by WhatsApp
+    const text = `RSVP\nName: ${name}\nFamily: ${family}\nAttending: ${attending ? "Yes" : "No"}\nAdults: ${adults}\nChildren: ${children}\nTotal: ${adults + children}${message ? "\nNote: " + message : ""}`;
+    window.open(`https://wa.me/${PHONES[0]}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+    status.textContent = t("waOpened");
+    return;
+  }
+  $("#send").disabled = true;
+  status.textContent = t("sending");
+  try {
+    const { error } = await db.from("rsvps").insert({
+      name, family, attending, adults, children, guests: adults + children, message: message || null
+    });
+    if (error) throw error;
+    attendedAnswer = attending;
+    form.hidden = true;
+    $("#thanks").textContent = t(attending ? "okYes" : "okNo");
+    $("#thanks").hidden = false;
+  } catch (err) {
+    console.warn(err);
+    status.textContent = t("fail");
+    $("#send").disabled = false;
+  }
+};
+
+/* ---------- Loader and back to top ---------- */
+const hideLoader = () => $("#loader").classList.add("done");
+Promise.all([document.fonts?.ready, new Promise(r => setTimeout(r, 1500))]).then(hideLoader);
+setTimeout(hideLoader, 4000);
+$("#top").onclick = () => scrollTo({top:0, behavior:reduced ? "auto" : "smooth"});
+addEventListener("scroll", () => $("#top").hidden = scrollY < 500, {passive:true});
+
+/* ---------- Start ---------- */
+let saved = new URLSearchParams(location.search).get("lang");
+try { saved ||= localStorage.getItem("lang"); } catch {}
+setLang(saved === "bn" ? "bn" : "en");
+</script>
+</body>
+</html>
